@@ -1,4 +1,4 @@
-The namespace `insn.op` defines a corresponding helper fn for every bytecode instruction, all of which take a `MethodVisitor` as their first argument. Below, instead of a sequence of ops, `:emit` is a fn that is passed the visitor object when the class bytecode is being written.
+The namespace `insn.op` defines a corresponding helper fn for every bytecode instruction, all of which take an ASM `MethodVisitor` as their first argument. Below, instead of a sequence of ops, `:emit` is a fn that is passed the visitor object when the class bytecode is being written.
 
 Using a fn is sometimes more convenient than splicing together a seq for complex generation scenarios.
 
@@ -25,8 +25,10 @@ Using a fn is sometimes more convenient than splicing together a seq for complex
 (def ops
   (insn/new-instance
     {:flags #{:public}, :name 'my.math.IncImpl, :interfaces ['my.math.Inc]
-     :methods [{:flags #{:public}, :name :inc, :desc [:long :long], :emit (make-inc :long)}
-               {:flags #{:public}, :name :inc, :desc [:double :double], :emit (make-inc :double)}]}))
+     :methods [{:flags #{:public}, :name :inc, :desc [:long :long]
+                :emit (make-inc :long)}
+               {:flags #{:public}, :name :inc, :desc [:double :double]
+                :emit (make-inc :double)}]}))
 
 (.inc ops 42)   ;; => 43
 (.inc ops 43.0) ;; => 44.0

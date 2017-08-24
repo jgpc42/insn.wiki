@@ -1,19 +1,19 @@
 [[Home]]
 
 ## Examples
-* [[Interface-Implementation]]
-* [[Clojure-Helpers]]
-* [[Faster-HashCode]]
+* [[Interface Implementation]]
+* [[Clojure Helpers]]
+* [[Faster HashCode]]
 * [[Annotations]]
 
 ## Topics
-* [[Bytecode-Version]]
-* [[Constant-Numbers]]
-* [[Higher-Level-API]]
-* [[Using-External-ASM]]
+* [[Bytecode Version]]
+* [[Constant Numbers]]
+* [[Higher-Level API]]
+* [[Using External ASM]]
 
 ## Other
-* [[Why-The-Name]]
+* [[Why the name?|Why The Name]]
 
 ## References
 * [Documentation](https://jgpc42.github.io/insn/doc)
