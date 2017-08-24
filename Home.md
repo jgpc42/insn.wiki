@@ -1,1 +1,1 @@
-Welcome to the insn wiki!
+Please see the sidebar for links.
