@@ -7,6 +7,7 @@
 * [[Annotations]]
 
 ## Topics
+* [[Avoiding Reflection]]
 * [[Bytecode Version]]
 * [[Constant Numbers]]
 * [[Higher-Level API]]
