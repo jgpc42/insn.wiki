@@ -1,7 +1,5 @@
 The namespace `insn.op` defines a corresponding helper fn for every bytecode instruction, all of which take an ASM `MethodVisitor` as their first argument. Below, instead of a sequence of ops, `:emit` is a fn that is passed the visitor object when the class bytecode is being written.
 
-Using a fn is sometimes more convenient than splicing together a seq for complex generation scenarios.
-
 ```clojure
 (require '[insn.core :as insn]
          '[insn.op :as op])
@@ -35,3 +33,5 @@ Using a fn is sometimes more convenient than splicing together a seq for complex
 ```
 
 We use the `new-instance` helper to quickly define and instantiate an instance of our class.
+
+Using an `:emit` fn can be useful when performance is of utmost importance.
