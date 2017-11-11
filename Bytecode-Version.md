@@ -4,7 +4,7 @@ By default, this library generates version 1.7 bytecode (the most recent support
 (insn/visit (assoc class-data :version 1.5))
 ```
 
-Additionally, the dynamic var `insn.core/*bytecode-version*` is available. Binding this allow overriding the default bytecode version of `1.7`.
+Additionally, the dynamic var `insn.core/*bytecode-version*` is available. Binding this allows overriding the default bytecode version of `1.7`.
 
 Finally, you may also select the bytecode version when using `insn.clojure/defn`.
 
