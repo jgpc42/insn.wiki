@@ -16,3 +16,10 @@ Since method bytecode is built from arbitrarily nested Clojure sequences, making
 (str (insn/new-instance class-data))
 ;; => "foo,bar,quux"
 ```
+
+For more on organizing and combining bytecode snippets, see the [jmh-clojure][jmh] project (it is one of the reasons this library was written). In particular, the [jmh.instrument][instrument] namespace.
+
+
+
+[instrument]:  https://github.com/jgpc42/jmh-clojure/blob/master/src/jmh/instrument.clj
+[jmh]:         https://github.com/jgpc42/jmh-clojure
