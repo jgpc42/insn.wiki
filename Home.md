@@ -2,7 +2,7 @@
 * [[Interface Implementation]]
   - Demonstrate use of the lower-level `insn.op` namespace.
 * [[Clojure Helpers]]
-  - Create Clojure fns that execute arbitary bytecode.
+  - Create Clojure fns that execute arbitrary bytecode.
 * [[Faster HashCode]]
   - Tight-loop integer performance on par with Java, without using Java.
 * [[Annotations]]
