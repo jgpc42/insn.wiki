@@ -22,6 +22,9 @@ Since the argument list is adorned with the proper metadata, the above generates
 
 Note that it helps to have some understanding of how Clojure compiles fns before using these. To learn more, I would suggest using the excellent [no.disassemble][nodis] library to disassemble some Clojure fns.
 
+For additional examples, see the [demo][demo] file from the test-suite.
 
 
+
+[demo]:   https://github.com/jgpc42/insn/blob/master/dev-resources/demo/core.clj
 [nodis]:  https://github.com/gtrak/no.disassemble
