@@ -5,6 +5,7 @@
 * [[Clojure Helpers]]
 * [[Faster HashCode]]
 * [[Annotations]]
+* [[Java 9 Modules]]
 
 ## Topics
 * [[Avoiding Reflection]]

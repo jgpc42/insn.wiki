@@ -7,6 +7,8 @@
   - Tight-loop integer performance on par with Java, without using Java.
 * [[Annotations]]
   - How to annotate generated classes, fields, and methods.
+* [[Java 9 Modules]]
+  - Emit modules and consume them from Java 9.
 
 ## Topics
 * [[Avoiding Reflection]]
