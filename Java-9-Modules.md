@@ -9,7 +9,7 @@ First, we'll create our [`deps.edn`][deps] file. Since the ASM version bundled w
         org.ow2.asm/asm {:mvn/version "6.0"}}}
 ```
 
-Next, we start a REPL with our above dependencies loaded:
+Next, we start a REPL with our above dependencies on the class path:
 
 ```bash
 $ clj -r
@@ -25,7 +25,11 @@ Like with class types, modules are just simple data:
 (def astro-module-data
   {:id :org.astro
    :exports [:org.astro]})
+```
 
+We need some types that will reside in our separate modules:
+
+```clojure
 (def world-class-data
   {:name 'org.astro.World
    :methods [{:flags [:public :static]
@@ -71,7 +75,7 @@ Now we write our two simple modules named `com.greetings` and `org.astro` to the
     type/write) ;; to ./mods/org.astro/org/astro/World.class
 ```
 
-We can now run our main class from within the `com.greetings` module:
+We can run our main class from within the `com.greetings` module using Java 9:
 
 ```bash
 $ java -version
