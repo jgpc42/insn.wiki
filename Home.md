@@ -19,8 +19,6 @@
   - Emitting primitive constants: `int` and `float` vs. `long` and `double`.
 * [[Higher-Level API]]
   - Decouple and organize bytecode instruction snippets.
-* [[Using External ASM]]
-  - How to use an external (non-bundled) ASM library.
 
 ## Other
 * [[Why the name?|Why The Name]]

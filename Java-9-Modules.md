@@ -9,6 +9,8 @@ First, we'll create our [`deps.edn`][deps] file. Since the ASM version bundled w
         org.ow2.asm/asm {:mvn/version "6.0"}}}
 ```
 
+(Note: since `0.3.0`, the ASM dependency is no longer necessary.)
+
 Next, we start a REPL with our above dependencies on the class path:
 
 ```bash

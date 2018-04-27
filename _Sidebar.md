@@ -12,7 +12,6 @@
 * [[Bytecode Version]]
 * [[Constant Numbers]]
 * [[Higher-Level API]]
-* [[Using External ASM]]
 
 ## Other
 * [[Why the name?|Why The Name]]
