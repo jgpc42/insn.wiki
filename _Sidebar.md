@@ -14,6 +14,7 @@
 * [[Higher-Level API]]
 
 ## Other
+* [[Dependency Problems]]
 * [[Why the name?|Why The Name]]
 
 ## References

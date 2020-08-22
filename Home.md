@@ -21,6 +21,8 @@
   - Decouple and organize bytecode instruction snippets.
 
 ## Other
+* [[Dependency Problems]]
+  - Read this if you experience issues when attempting to load `insn`.
 * [[Why the name?|Why The Name]]
   - What is an *"insn"* anyway?
 
