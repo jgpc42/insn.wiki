@@ -9,6 +9,8 @@ You can work around this error by adding an exclusion to the conflicting depende
   :dependencies [[dep.uses.asm "0.42" :exclusions [org.ow2.asm/asm]]])
 ```
 
+Alternatively, if you do not need recent features or other fixes, you can try version [`0.2.1`][old] of this library. This version uses Clojure's bundled `ASM`, by default.
+
 In a future version of `insn` this may be alleviated by using a tool such as [`mranderson`][mranderson].
 
 
@@ -16,3 +18,4 @@ In a future version of `insn` this may be alleviated by using a tool such as [`m
 [asm]:         https://asm.ow2.io/versions.html
 [async]:       https://mvnrepository.com/artifact/org.clojure/core.async/1.3.610
 [mranderson]:  https://github.com/benedekfazekas/mranderson
+[old]:         https://github.com/jgpc42/insn/blob/master/CHANGELOG.md#021-2018-01-25
