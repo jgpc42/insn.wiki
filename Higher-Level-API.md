@@ -19,7 +19,10 @@ Since method bytecode is built from arbitrarily nested Clojure sequences, making
 
 For more on organizing and combining bytecode snippets, see the [jmh-clojure][jmh] project (it is one of the reasons this library was written). In particular, the [jmh.instrument][instrument] namespace.
 
+Chris Nuernberger has also written an excellent [blog post][post] that has a section detailing the use of insn as the bytecode-later in a translation of a custom AST that describes efficient N-dimensional numerical transformations.
+
 
 
 [instrument]:  https://github.com/jgpc42/jmh-clojure/blob/master/src/jmh/instrument.clj
 [jmh]:         https://github.com/jgpc42/jmh-clojure
+[post]:        https://github.com/techascent/tech.datatype/blob/57988eef8e544b02f6f36a1b6f52aef3a02cb0d1/docs/dimensions-bytecode-gen.md
